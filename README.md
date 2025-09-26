@@ -28,7 +28,7 @@
 
 ---
 
-## Architecture Notes (Report 30%)
+
 - Recursion depth is bounded by design:
     - QuickSort uses smaller-side recursion to ensure depth ≈ O(log n).
     - MergeSort reuses buffers and switches to insertion sort at small sizes.
